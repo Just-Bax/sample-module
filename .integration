@@ -1,2 +1,4 @@
-# Minimal non-executable test module.
-# No "command" property: the module installs no code, settings or schedule.
+command = python3 start_module.py
+settings_file_name = settings.json
+default_schedule = 0 0 0/1 * * ?
+read_from_stdout = false
